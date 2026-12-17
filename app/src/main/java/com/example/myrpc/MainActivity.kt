@@ -1,0 +1,10 @@
+settings.gradle.kts
+build.gradle.kts
+.gitignore
+.github/workflows/build.yml
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/example/myrpc/Template.kt
+app/src/main/java/com/example/myrpc/DiscordRpc.kt
+app/src/main/java/com/example/myrpc/RpcService.kt
+app/src/main/java/com/example/myrpc/MainActivity.kt
